@@ -1,0 +1,39 @@
+#reduce
+
+#Q11. 
+from functools import reduce
+numbers = [10, 20, 30, 40, 50]
+result = reduce(lambda x, y: x + y, numbers)
+print(result)
+
+
+#Q12. 
+from functools import reduce
+numbers = [25, 80, 15, 100, 45]
+result = reduce(lambda x, y: x if x > y else y, numbers)
+print(result)
+
+
+
+#Q13. 
+from functools import reduce
+numbers = [1, 2, 3, 4, 5]
+result = reduce(lambda x, y: x * y, numbers)
+print(result)
+
+
+
+#Q14.
+from functools import reduce
+words = ["Python", "is", "awesome"]
+result = reduce(lambda x, y: x + " " + y, words)
+print(result)
+
+
+
+#Q15. 
+from functools import reduce
+employees = [ {"name": "Vidya", "salary": 30000},{"name": "Bhairavi", "salary": 45000},]
+result = reduce(lambda total, emp: total + emp["salary"],employees, 0)
+print(result)
+

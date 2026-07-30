@@ -1,0 +1,10 @@
+body{
+    background-image:url('flowers.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+p{
+    color:blueviolet;
+    font: size 35px;
+    text-decoration: Underline;
+}

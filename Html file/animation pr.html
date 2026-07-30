@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bouncing Ball</title>
+
+<style>
+    .ball{
+        width:100px;
+        height:100px;
+        background-color:red;
+        border-radius:50%;
+        position:relative;
+        animation-name:bounce;
+        animation-duration:2s;
+        animation-iteration-count:infinite;
+        animation-direction:alternate;
+    }
+
+    @keyframes bounce{
+        0%{
+            top:0px;
+            left:0px;
+            background-color:red;
+        }
+
+        25%{
+            top:200px;
+            left:50px;
+            background-color:blue;
+        }
+
+        50%{
+            top:0px;
+            left:100px;
+            background-color:green;
+        }
+
+        75%{
+            top:200px;
+            left:150px;
+            background-color:orange;
+        }
+
+        100%{
+            top:0px;
+            left:200px;
+            background-color:purple;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="ball"></div>
+
+</body>
+</html>

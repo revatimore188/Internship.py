@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 100px;
+            height:100px;
+            border: 3px solid black;
+            animation-name: mydiv;
+            animation-duration: 2s;
+            animation-iteration-count:3;
+            position: relative;
+            animation-delay: 5s;
+            animation-direction: reverse;
+        }
+        @keyframes mydiv{
+            0%
+            {
+                background-color: aqua;
+                left: 0px;
+                top:0;
+            }
+            25%
+            {
+                background-color: aquamarine;
+                top:0;
+                left:200px;
+            }
+            50%
+            {
+                background-color: brown;
+                top:200px;
+                left: 200px;
+            }
+            75%
+            {
+                background-color: chocolate;
+                top:200px;
+                left: 0;
+            }
+            100%
+            {
+                left:0;
+                top:0;
+            }
+        }
+        @keyframes  mydiv
+        {
+            0%
+            {
+                background-color: blueviolet;
+                left: 0;
+                top:0
+            }
+            100%
+            {
+                background-color: brown;
+                bottom: 0;
+                right: 200px;
+            }
+        }
+        @keyframes mydiv{
+         from{
+                background-color:blue;
+            }
+            to{
+                transform: scale(3,2);
+            }
+        }*/
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>

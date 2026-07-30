@@ -1,0 +1,175 @@
+#Q1
+class Student:
+     def __init__(self):
+        self.name="Ram"
+        self.age=17
+     def Display(self):
+         print("student name is",self.name)
+         print("age is",self.age)
+
+stu=Student()
+stu.Display()
+
+#Q2
+class Employee:
+    def __init__(self):
+        self.emp_id="123"
+        self.name="Shyam"
+        self.salary=2000
+    def Display(self):
+        print("employee id is",self.emp_id)
+        print("employee name is",self.name)
+        print("employee salary is",self.salary)
+
+emp=Employee()
+emp.Display()
+
+#Q3
+class Car:
+    def __init__(self):
+        self.brand = "Honda"
+        self.model = 2025
+        self.price = 10000
+
+    def display_car(self):
+        print("car brand is",self.brand)
+        print("car model is",self.model)
+        print("car price is",self.price)
+
+c=Car()
+c.display_car()
+
+#Q4
+class Book:
+    def __init__(self):
+        self.title = "shyam chi aai"
+        self.author = "sane guruji"
+        self.price =100
+
+    def book_info(self):
+        print("book title is",self.title)
+        print("book author is",self.author)
+        print("book price is",self.price)
+
+bk=Book()
+bk.book_info()
+
+
+#Q5
+class Rectangle:
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+
+    def calculate_area(self):
+        return self.length * self.width
+
+r = Rectangle(10, 5)
+print("Area =", r.calculate_area())
+
+
+
+#Q6
+class Circle:
+    def __init__(self,radius):
+        self.radius = radius
+
+    def calculate_area(self):
+        return 3.14 * self.radius * self.radius
+
+c=Circle(7)
+print("Area=",c.calculate_area())
+
+
+#Q7
+class mobile:
+    def __init__(self, brand, model, RAM, price):
+        self.brand=brand
+        self.model=model
+        self.RAM=RAM
+        self.price=price
+
+    def display_mobile(self):
+        print(self.brand, self.model, self.RAM, self.price )
+
+m = mobile("oppo", "A3", "8gb", 18000)
+m.display_mobile()
+
+#Q8
+class LibraryBook:
+    def __init__(self, book_id, title, author, available_copies):
+        self.book_id = book_id
+        self.title = title
+        self.author = author
+        self.available_copies = available_copies
+
+    def issue_book(self):
+        if self.available_copies > 0:
+            self.available_copies -= 1
+            print("Book Issued")
+        else:
+            print("No copies available")
+
+    def return_book(self):
+        self.available_copies += 1
+        print("Book Returned")
+
+    def display_details(self):
+        print("Book ID:", self.book_id)
+        print("Title:", self.title)
+        print("Author:", self.author)
+        print("Available Copies:", self.available_copies)
+
+b = LibraryBook(126, "Python", "Guido", 5)
+b.issue_book()
+b.return_book()
+b.display_details()
+
+#Q9
+class Product:
+    def __init__(self, product_id, product_name, quantity, price):
+        self.product_id = product_id
+        self.product_name = product_name
+        self.quantity = quantity
+        self.price = price
+
+    def add_stock(self, qty):
+        self.quantity += qty
+
+    def remove_stock(self, qty):
+        if qty <= self.quantity:
+            self.quantity -= qty
+
+    def display_product(self):
+        print("ID:", self.product_id)
+        print("Name:", self.product_name)
+        print("Quantity:", self.quantity)
+        print("Price:", self.price)
+
+p = Product(1, "Laptop", 10, 50000)
+p.add_stock(5)
+p.display_product()
+
+#Q10
+class BankAccount:
+    def __init__(self, account_number, holder_name, balance):
+        self.account_number = account_number
+        self.holder_name = holder_name
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+
+    def withdraw(self, amount):
+        if amount <= self.balance:
+            self.balance -= amount
+        else:
+            print("Insufficient Balance")
+
+    def check_balance(self):
+        print("Balance:", self.balance)
+
+acc = BankAccount(12345, "Tanuja", 10000)
+acc.deposit(2000)
+acc.withdraw(1500)
+acc.check_balance()

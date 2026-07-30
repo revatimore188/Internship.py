@@ -1,0 +1,119 @@
+#Inheritance
+# class Animal:
+#     def __init__(self):
+#         self.name=" "
+
+#     def show(self):
+#         print("animal name is {self.name}")
+
+# class Cat(Animal):
+#     def make_sound(self):
+#         return "cat sound is meow"
+
+# c=Cat()
+# c.name="cat"
+# print(c.name)
+# print(c.make_sound())
+
+
+#multiple inheritance
+# class Father:
+#     def __init__(self):
+#         self.fname = "abc"
+
+#     def father(self):
+#         print(f"father name is {self.fname}")
+
+
+# class Mother:
+#     def __init__(self):
+#         self.mname = "xyz"
+
+#     def mother(self):
+#         print(f"mother name is {self.mname}")
+
+
+# class Child(Father, Mother):
+#     def __init__(self):
+#         Father.__init__(self)
+#         Mother.__init__(self)
+#         self.cname = "pqr"
+
+#     def child(self):
+#         print(f"child name is {self.cname}")
+
+
+# c = Child()
+
+# c.father()
+# c.mother()
+# c.child()
+
+# #multilevel
+# class Grandfather:
+#     def __init__(self):
+#         self.gname = "abc"
+
+#     def grandfather(self):
+#         print("grandfather name is {self.fname}")
+
+
+#Heirarchical inheritance
+# class Father:
+#      def __init__(self):
+#          self.fname = "xyz"
+
+#      def father(self):
+#          print("father name is {self.fname}")
+
+
+# class Child1(Father):
+#      def __init__(self):
+#          Father.__init__(self)
+        
+#          self.cname = "pqr"
+
+#      def child(self):
+#          print("first child name is {self.cname}")
+
+# class Child2(Father):
+#      def __init__(self):
+#          Father.__init__(self)
+#          self.cname = "abc"
+
+#      def child(self):
+#          print("second child name is {self.cname}")
+
+
+# c1=Child1()
+# c1.child()
+# c1.father()
+
+# c2=Child2()
+# c2.child()
+# c2.father()
+
+#Hybrid inheritance
+
+class School:
+    def school(self):
+        print("this is school class method")
+
+class Student1(School):
+    def show1(self):
+        print("this is student first method")
+
+class Student2(School):
+    def show2(self):
+        print("this is student second method")
+
+class Student3(Student1,School):
+    def show3(self):
+        Student2.show2(self)
+        print("this is student third method")
+
+
+s=Student3()
+s.school()
+s.show1()
+s.show3()

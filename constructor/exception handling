@@ -1,0 +1,74 @@
+#Exception hadling
+# try:
+#     a=10
+#     b="sumago"
+#     c=a+b
+# except TypeError:
+#     print("do not add int and string")
+
+# try:
+#     print("value of z is ",z)
+
+# except NameError:
+#     print("variable not defined")
+
+# try:
+#     a=int(input("eneter first number :"))
+#     b=int(input("eneter second number :"))
+#     c=a/b
+# except ZeroDivisionError:
+#     print("do not divide by zero")
+
+# except ValueError:
+#     print("do not enter symbol,character")
+
+# else:
+#     print("division is",c)
+
+# finally:
+#     print("always executed")
+
+
+#index error
+# try:
+#     l=[1,2,3,4,5,7]
+#     print(l[6])
+
+# except IndexError:
+#     print("6 th index is not available in list")
+
+
+
+# #Key error
+# try:
+#     d={'name':'sumago','city':'nashik'}
+#     print(d['age'])
+
+# except KeyError:
+#     print("age key is not found ")
+
+# #Q10
+# try:
+#     l = [10, 20, 30, 40, 50, 70]
+
+#     print(l[60])
+
+# except IndexError:
+#     print("60th index is not available in the list")
+
+
+
+#userdefined
+class AgeIsNotValid(Exception):
+     pass
+
+
+try:
+    age=int(input("enter age: "))
+    if age<=18:
+        raise AgeIsNotValid
+    else:
+        print("you are eligible for voting")
+
+except AgeIsNotValid:
+    print("you are age not for valid for voting")

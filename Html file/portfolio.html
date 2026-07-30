@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #5fb5d433;
+
+        }
+
+
+        header {
+            add: portfolio;
+            background: #dd4dd1;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 80px;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: #2b0d98;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(232, 175, 220);
+            margin-left: 20px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #261db0;
+        }
+        
+
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px;
+            background: url("flower,.webp") no-repeat center;
+            background-size: cover;
+            color: rgb(65, 41, 162);
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+        }
+
+        .hero-text h2 {
+            color: #341b98;
+            font-size: 45px;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            line-height: 25px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #977ec0;
+            color: rgb(29, 36, 136);
+            text-decoration: none;
+            border-radius: 5px;
+            margin-right: 15px;
+        }
+
+        .btn2 {
+            background: transparent;
+            border: 2px solid rgb(35, 19, 19);
+        }
+
+
+        section {
+            padding: 60px 80px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .about {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about img {
+               width: 250px;
+               height: 250px;
+               border-radius: 50%;
+               object-fit: cover;
+           
+        }
+
+        .about-text p {
+            margin: 15px 0;
+            line-height: 28px;
+        }
+
+        form input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+        }
+
+        form button {
+            padding: 12px 30px;
+            background: #ff4d94;
+            color: white;
+            border: none;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #08132d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width:768px) {
+
+            header {
+                flex-direction: column;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .skill-box,
+            .project-box,
+            .edu {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">REVATI.</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h3>HI, I'M</h3>
+
+            <h2>Revati More</h2>
+
+            <h1>Frontend Developer</h1>
+
+            <p>
+                I build beautiful, responsive and user-friendly websites
+                using HTML, CSS and JavaScript.
+            </p>
+
+            <a href="#" class="btn">Download CV</a>
+            <a href="#" class="btn btn2">Hire Me</a>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="title">ABOUT ME</h2>
+
+        <div class="about">
+            <img src="revati.jpeg" alt="Revati More">
+
+            <div class="about-text">
+
+                <h2>Hello! I'm Revati More</h2>
+
+                <p>
+                    I am a passionate Frontend Developer who loves creating
+                    beautiful and responsive websites.
+                </p>
+
+                <p><b>Name :</b> Revati More</p>
+                <p><b>Email :</b> revatimore9325@gmail.com</p>
+                <p><b>From :</b> Chopda, Maharashtra</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        © 2026 Revati More | All Rights Reserved
+
+    </footer>
+
+</body>
+
+</html>

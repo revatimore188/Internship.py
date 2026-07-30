@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girl Riding Cycle</title>
+
+<style>
+    body{
+        margin:0;
+        overflow:hidden;
+        
+    }
+
+    /* Road */
+    .road{
+        position:absolute;
+        bottom:0;
+        width:100%;
+        height:120px;
+        border-top:5px solid;
+    }
+
+    /* Cycle GIF */
+    .cycle{
+        position:absolute;
+        bottom:100px;
+        left:-250px;
+        width:220px;
+        animation:ride 8s linear ;
+    }
+
+    @keyframes ride{
+        0%{
+            left:-250px;
+        }
+
+        100%{
+            left:100%;
+        }
+    }
+    
+</style>
+
+</head>
+<body>
+
+<img src="girl cycle.gif" class="cycle" alt="Girl Riding Cycle">
+
+<div class="road"></div>
+
+</body>
+</html>

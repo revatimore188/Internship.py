@@ -1,0 +1,129 @@
+class Vehicle:
+    def __init__(self, number, owner, vtype, hours):
+        self.number = number
+        self.owner = owner
+        self.vtype = vtype
+        self.hours = hours
+
+
+class ParkingLot:
+    def __init__(self):
+        self.slots = ["Empty"] * 10
+        self.vehicles = []
+        self.revenue = 0
+
+    def entry(self):
+        if "Empty" not in self.slots:
+            print("Parking Full!")
+            return
+
+        number = input("Enter Vehicle Number: ")
+        owner = input("Enter Owner Name: ")
+        vtype = input("Enter Vehicle Type (Bike/Car/Truck): ")
+        hours = int(input("Enter Parking Hours: "))
+
+        vehicle = Vehicle(number, owner, vtype, hours)
+
+        for i in range(10):
+            if self.slots[i] == "Empty":
+                self.slots[i] = vehicle
+                self.vehicles.append(vehicle)
+                print("Slot Allocated : P", i + 1)
+                print("Ticket Created for", number)
+                break
+
+    def exit(self):
+        number = input("Enter Vehicle Number: ")
+
+        for i in range(10):
+            if self.slots[i] != "Empty":
+                if self.slots[i].number == number:
+
+                    if self.slots[i].vtype.lower() == "bike":
+                        fee = self.slots[i].hours * 20
+                    elif self.slots[i].vtype.lower() == "car":
+                        fee = self.slots[i].hours * 50
+                    else:
+                        fee = self.slots[i].hours * 100
+
+                    self.revenue += fee
+
+                    print("Parking Fee = Rs", fee)
+                    print("Slot P", i + 1, "Freed")
+
+                    self.slots[i] = "Empty"
+                    return
+
+        print("Vehicle Not Found!")
+
+    def empty_slots(self):
+        print("Empty Slots:")
+        for i in range(10):
+            if self.slots[i] == "Empty":
+                print("P" + str(i + 1), end=" ")
+        print()
+
+    def occupied_slots(self):
+        print("Occupied Slots:")
+        for i in range(10):
+            if self.slots[i] != "Empty":
+                print("P" + str(i + 1), "-", self.slots[i].number)
+
+    def report(self):
+        total_hours = 0
+
+        for i in range(10):
+            if self.slots[i] != "Empty":
+                total_hours += self.slots[i].hours
+
+        occupied = 0
+        empty = 0
+
+        for i in range(10):
+            if self.slots[i] == "Empty":
+                empty += 1
+            else:
+                occupied += 1
+
+        print("\n----- Parking Report -----")
+        print("Total Vehicles :", len(self.vehicles))
+        print("Total Hours :", total_hours)
+        print("Revenue : Rs", self.revenue)
+        print("Empty Slots :", empty)
+        print("Occupied Slots :", occupied)
+
+
+p = ParkingLot()
+
+while True:
+    print("\nSMART PARKING MANAGEMENT SYSTEM")
+    print("1. Vehicle Entry")
+    print("2. Vehicle Exit")
+    print("3. Empty Slots")
+    print("4. Occupied Slots")
+    print("5. Parking Report")
+    print("6. Exit")
+
+    ch = int(input("Enter Choice: "))
+
+    if ch == 1:
+        p.entry()
+
+    elif ch == 2:
+        p.exit()
+
+    elif ch == 3:
+        p.empty_slots()
+
+    elif ch == 4:
+        p.occupied_slots()
+
+    elif ch == 5:
+        p.report()
+
+    elif ch == 6:
+        print("Parking System Closed")
+        break
+
+    else:
+        print("Invalid Choice")

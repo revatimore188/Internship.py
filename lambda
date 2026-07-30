@@ -1,0 +1,54 @@
+#lambda function
+
+#Q1.
+square=lambda a:a*a
+print(square(2))
+
+#Q2
+cube=lambda a:a*a*a
+print(cube(3))
+
+
+#Q3
+add = lambda a,b:a+b
+print(add(10,60))
+
+
+#Q4
+product=lambda a,b:a*b
+print(product(8,78))
+
+
+#Q5
+subtract = lambda a, b: a - b
+print(subtract(20, 10))
+
+
+#Q6
+multiply = lambda a, b: a * b
+print(multiply(5, 6))
+
+
+#Q7
+divide = lambda a, b: a / b if b != 0 else "Cannot divide by zero"
+print(divide(20, 5))
+
+
+#Q8
+maximum = lambda a, b: a if a > b else b
+print(maximum(15, 8))
+
+
+#Q9
+minimum = lambda a, b: a if a < b else b
+print(minimum(15, 8))
+
+
+#Q10
+even_odd = lambda n: "Even" if n % 2 == 0 else "Odd"
+print(even_odd(7))
+
+
+#Q11
+c_to_f = lambda c: (c * 9/5) + 32
+print(c_to_f(25))

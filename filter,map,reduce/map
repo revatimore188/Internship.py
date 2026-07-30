@@ -1,0 +1,32 @@
+#map
+#Q1.
+
+numbers = [1, 2, 3, 4, 5]
+result = list(map(lambda x: x ** 2, numbers))
+print(result)
+
+#Q2. 
+names = ["rahul", "aman", "priya", "neha"]
+result = list(map(str.upper, names))
+print(result)
+
+
+#Q3. 
+celsius = [0, 20, 30, 40]
+result = list(map(lambda c: (c * 9/5) + 32, celsius))
+print(result)
+
+
+#Q4. 
+prices = [100, 200, 300, 400]
+result = list(map(lambda price: price * 1.18, prices))
+print(result)
+
+
+#Q5.
+salaries = [30000, 40000, 50000]
+result = list(map(lambda salary: salary * 1.10, salaries))
+print(result)
+
+
+

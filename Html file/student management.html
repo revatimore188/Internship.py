@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Grade Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+.container{
+    width:500px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(232, 214, 214);
+}
+
+h1{
+    text-align:center;
+    color:#d481d3;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:12px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid rgb(210, 181, 181);
+    border-radius:5px;
+}
+
+.buttons{
+    margin-top:20px;
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+button{
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    opacity:.9;
+}
+
+.calculate{
+    background:#4e4edd;
+    color:white;
+}
+
+.reset{
+    background:rgb(173, 45, 31);
+    color:white;
+}
+
+.print{
+    background:rgb(30, 78, 155);
+    color:white;
+}
+
+#result{
+    margin-top:25px;
+    padding:20px;
+    background:#eef5ff;
+    border-radius:10px;
+    font-size:18px;
+    
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Student Grade Management System</h1>
+
+<label>Student Name</label>
+<input type="text" id="name">
+
+<label>Roll Number</label>
+<input type="number" id="roll">
+
+<label>English Marks</label>
+<input type="number" id="english">
+
+<label>Mathematics Marks</label>
+<input type="number" id="maths">
+
+<label>Science Marks</label>
+<input type="number" id="science">
+
+<label>Computer Marks</label>
+<input type="number" id="computer">
+
+<label>Social Studies Marks</label>
+<input type="number" id="social">
+
+<div class="buttons">
+
+<button class="calculate" onclick="displayResult()">Calculate Result</button>
+
+<button class="reset" onclick="resetForm()">Reset</button>
+
+<button class="print" onclick="printResult()">Print</button>
+
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function validateInputs() {
+    let name = document.getElementById("name").value.trim();
+
+    if (name == "") {
+        alert("Please Enter Student Name" );
+        return false;
+    }
+
+    return true;
+}
+
+function calculateTotal(english, maths, science, computer, social) {
+    return english + maths + science + computer + social;
+}
+
+function calculatePercentage(total) {
+    return (total / 500) * 100;
+}
+
+function calculateGrade(percentage) {
+    if (percentage >= 90)
+        return "A+";
+    else if (percentage >= 80)
+        return "A";
+    else if (percentage >= 70)
+        return "B";
+    else if (percentage >= 60)
+        return "C";
+    else if (percentage >= 50)
+        return "D";
+    else
+        return "F";
+}
+
+function checkResult(english, maths, science, computer, social) {
+    if (english >= 35 && maths >= 35 && science >= 35 && computer >= 35 && social >= 35)
+        return "PASS";
+    else
+        return "FAIL";
+}
+
+function displayResult() {
+    if (!validateInputs())
+        return;
+
+    let name = document.getElementById("name").value;
+    let roll = document.getElementById("roll").value;
+
+    let english = Number(document.getElementById("english").value);
+    let maths = Number(document.getElementById("maths").value);
+    let science = Number(document.getElementById("science").value);
+    let computer = Number(document.getElementById("computer").value);
+    let social = Number(document.getElementById("social").value);
+
+    let total = calculateTotal(english, maths, science, computer, social);
+    let percentage = calculatePercentage(total);
+    let grade = calculateGrade(percentage);
+    let result = checkResult(english, maths, science, computer, social);
+
+    let color = (result == "PASS") ? "green" : "red";
+
+    document.getElementById("result").innerHTML =
+        "<h2>Student Result</h2>" +
+        "<hr>" +
+        "<b>Name:</b> " + name + "<br><br>" +
+        "<b>Roll No:</b> " + roll + "<br><br>" +
+        "<b>Total:</b> " + total + " / 500<br><br>" +
+        "<b>Percentage:</b> " + percentage.toFixed(2) + "%<br><br>" +
+        "<b>Grade:</b> " + grade + "<br><br>" +
+        "<b>Result:</b> <span style='color:" + color + ";'>" + result + "</span>";
+}
+
+function resetForm() {
+    document.getElementById("name").value = "";
+    document.getElementById("roll").value = "";
+    document.getElementById("english").value = "";
+    document.getElementById("maths").value = "";
+    document.getElementById("science").value = "";
+    document.getElementById("computer").value = "";
+    document.getElementById("social").value = "";
+    document.getElementById("result").innerHTML = "";
+}
+
+function printResult() {
+    window.print();
+}
+
+</script>
+
+</body>
+</html>

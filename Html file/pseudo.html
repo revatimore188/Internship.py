@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       a:link
+       {
+        color:brown;
+        font-size: 30px;
+       }
+       a:visited{
+        color:orangered;
+        font-size: 30px;
+       }
+       a:active
+       {
+        color:aqua;
+        font-size: 35px;
+       }
+       a:hover{
+        font-size:40px;
+        color: chartreuse;
+       }
+       input:focus{
+        background-color: yellow;
+       }
+       p::first-letter
+       {
+        color:brown;
+        font-size: 20px;
+       }
+       p::first-line
+       {
+        text-decoration: underline;
+        font-size: 20px;
+       }
+       p::before
+       {
+        content:url('smile.jpg');
+       }
+       p::after
+       {
+        content: "Thank You";
+        color:red;
+       }
+       p::selection
+       {
+            background-color: aquamarine;
+       }
+       li::marker
+       {
+        color:brown;
+
+       }
+       #box
+       {
+        width: 200px;
+        height: 300px;
+        border: 1px solid black;
+        box-shadow: 2px 5px 5px blue;
+       }
+       #box:hover{
+        background-color: aqua;
+       }
+       h2{
+        text-shadow: 5px 5px 3px  red;
+       }
+       h2:hover{
+        display: none;
+       }
+    </style>
+</head>
+<body>
+     <h2>Pseudo class</h2>
+     <h3>link</h3>
+     <h3>visited</h3>
+     <h3>hover</h3>
+     <h3>active</h3>
+     <h3>focus</h3>
+     <a href="">Click Here</a>
+     <input type="text">
+     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cupiditate velit veniam sapiente iste, laborum commodi nisi 
+        accusamus consequatur eum hic rerum neque. Recusandae non magnam omnis cum quam, aperiam voluptas.
+     </p>
+     <ul>
+        <li>first-letter</li>
+        <li>first-line</li>
+        <li>selection</li>
+     </ul>
+     <div id="box">
+
+     </div>
+</body>
+</html>

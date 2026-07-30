@@ -1,0 +1,30 @@
+#reduce
+#Q1
+
+numbers = [10, 15, 22, 33, 40, 55, 60]
+result = list(filter(lambda x: x % 2 == 0, numbers))
+print(result)
+
+#Q2
+numbers = [-10, 5, -3, 8, 0, 15, -7]
+result = list(filter(lambda x: x > 0, numbers))
+print(result)
+
+
+#Q3. 
+names = ["Ram", "Shyam", "Dipa", "Piu", "Mau"]
+result = list(filter(lambda name: name.startswith("A"), names))
+print(result)
+
+
+#Q4.
+words = ["cat", "elephant", "dog", "tiger", "Lion"]
+result = list(filter(lambda word: len(word) > 5, words))
+print(result)
+
+#Q5.
+employees = [ {"name": "John", "salary": 35000},{"name": "Bob", "salary": 50000}]
+result = list(filter(lambda emp: emp["salary"] > 40000, employees))
+print(result)
+
+

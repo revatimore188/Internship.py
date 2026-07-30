@@ -1,0 +1,44 @@
+!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Events Example</title>
+</head>
+
+<body>
+
+<h2>JavaScript Events Example</h2>
+
+<!-- Mouseover Event -->
+<p onmouseover="mouseEvent()">Move mouse over this text</p>
+
+<!-- Keypress Event -->
+<input type="text" onkeypress="keyEvent()" placeholder="Type something">
+
+<br><br>
+
+<!-- Change Event -->
+<select onchange="changeEvent()">
+    <option value="">Select City</option>
+    <option>Mumbai</option>
+    <option>Pune</option>
+    <option>Delhi</option>
+</select>
+
+<script>
+
+/*function mouseEvent(){0
+    alert("Mouse moved over the text");
+}*/
+
+function keyEvent(){
+    document.write("Key pressed");
+}
+
+function changeEvent(){
+    alert("Selection changed");
+}
+
+</script>
+
+</body>
+</html>

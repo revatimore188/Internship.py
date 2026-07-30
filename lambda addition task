@@ -1,0 +1,70 @@
+#Addition task
+#Q1
+def divisible_by_3(n):
+    return n%3==0
+
+print(divisible_by_3(9))
+
+#Q2
+def area(length, width):
+    return length * width
+
+print(area(10, 5))
+
+
+#Q3
+def perimeter(length, width):
+    return 2 * (length + width)
+
+print(perimeter(10, 5))
+
+
+#Q4
+def simple_interest(p, r, t):
+    return (p * r * t) / 100
+
+print(simple_interest(1000, 5, 2))
+
+
+#Q5
+def celsius_to_fahrenheit(c):
+    return (c * 9/5) + 32
+
+print(celsius_to_fahrenheit(25))
+
+
+#Q6
+def fahrenheit_to_celsius(f):
+    return (f - 32) * 5/9
+
+print(fahrenheit_to_celsius(77))
+
+
+#Q7
+def vowel_or_consonant(ch):
+    if ch.lower() in "aeiou":
+        return "Vowel"
+    else:
+        return "Consonant"
+
+print(vowel_or_consonant('a'))
+
+
+#Q8
+def count_words(sentence):
+    return len(sentence.split())
+
+print(count_words("Python is easy to learn"))
+
+#Q9
+def list_length(lst):
+    return len(lst)
+
+print(list_length([1, 2, 3, 4, 5]))
+
+
+#Q10
+def list_sum(lst):
+    return sum(lst)
+
+print(list_sum([1, 2, 3, 4, 5]))

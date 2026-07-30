@@ -1,0 +1,266 @@
+# #Q1
+# try:
+#     a = int(input("Enter first number: "))
+#     b = int(input("Enter second number: "))
+#     print("Result:", a / b)
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+
+# #Q2
+# try:
+#     n = int(input("Enter an integer: "))
+#     print(n)
+# except ValueError:
+#     print("Invalid input")
+
+# #Q3
+# l = list(range(1, 11))
+# try:
+#     i = int(input("Enter index: "))
+#     print(l[i])
+# except IndexError:
+#     print("Invalid index")
+
+
+# #Q4
+# emp = {1:"Ram", 2:"Shyam", 3:"Rahul"}
+# try:
+#     key = int(input("Enter ID: "))
+#     print(emp[key])
+# except KeyError:
+#     print("Employee ID not found")
+
+
+# #Q5
+# try:
+#     a = 10
+#     b = "20"
+#     print(a + b)
+# except TypeError:
+#     print("Cannot add integer and string")
+
+
+# #Q6
+# import math
+# try:
+#     n = float(input("Enter number: "))
+#     print(math.sqrt(n))
+# except:
+#     print("Invalid input")
+
+
+# #Q6
+# try:
+#     s = input("Enter value: ")
+#     print(float(s))
+# except ValueError:
+#     print("Invalid conversion")
+
+
+# #Q7
+# t=(10,20,30,40,50)
+# try:
+#     i=int(input("Index error :"))
+#     print(t[i])
+
+# except IndexError:
+#     print("Invalid index :") 
+
+
+# #Q8
+# try:
+#     nums = list(map(int, input("Enter numbers: ").split()))
+#     print("Largest:", max(nums))
+# except ValueError:
+#     print("Invalid input")
+
+
+# #Q9. 
+# lst = [10, 20, 30, 40]
+# try:
+#     i = int(input("Enter index: "))
+#     lst.pop(i)
+#     print(lst)
+# except IndexError:
+#     print("Invalid index")
+
+
+# #Q10.
+# try:
+#     a = int(input("Enter first number: "))
+#     b = int(input("Enter second number: "))
+#     r = a / b
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+# else:
+#     print("Result:", r)
+# finally:
+#     print("Program ended")
+
+
+# #Q11
+# try:
+#     total = 0
+#     for i in range(5):
+#         total += int(input("Enter number: "))
+#     print("Sum =", total)
+# except ValueError:
+#     print("Invalid entry")
+
+
+# #Q12.
+# try:
+#     s = input("Enter string: ")
+#     if s == "":
+#         raise ValueError
+#     print(s[::-1])
+# except ValueError:
+#     print("Empty input")
+
+
+# #Q13.
+# try:
+#     l = float(input("Length: "))
+#     b = float(input("Breadth: "))
+#     print("Area =", l * b)
+# except ValueError:
+#     print("Invalid numeric value")
+
+
+# #Q14.
+# try:
+#     salary = float(input("Enter salary: "))
+#     if salary < 0:
+#         raise ValueError
+#     print("Valid salary")
+# except ValueError:
+#     print("Invalid salary")
+
+
+# #Q15.
+# try:
+#     age = int(input("Age: "))
+#     email = input("Email: ")
+#     mobile = input("Mobile: ")
+
+#     if age < 18:
+#         raise ValueError("Invalid age")
+#     if "@" not in email:
+#         raise ValueError("Invalid email")
+#     if len(mobile) != 10:
+#         raise ValueError("Invalid mobile")
+
+#     print("Registration Successful")
+# except ValueError as e:
+#     print(e)
+
+
+# #Q16
+# try:
+#     a = int(input("Enter number: "))
+#     b = int(input("Enter divisor: "))
+#     print(a / b)
+# except ValueError:
+#     print("Invalid number")
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+# finally:
+#     print("Execution completed")
+
+
+# #Q17
+# try:
+#     l = float(input("Length: "))
+#     w = float(input("Width: "))
+#     print("Area =", l * w)
+# except ValueError:
+#     print("Invalid input")
+
+
+
+# #Q18
+while True:
+    try:
+        a = float(input("Enter first number: "))
+        b = float(input("Enter second number: "))
+        op = input("Enter (+,-,*,/): ")
+
+        if op == '+':
+            print(a + b)
+        elif op == '-':
+            print(a - b)
+        elif op == '*':
+            print(a * b)
+        elif op == '/':
+            print(a / b)
+        else:
+            print("Invalid operator")
+    except ValueError:
+        print("Enter valid numbers")
+    except ZeroDivisionError:
+        print("Cannot divide by zero")
+
+    ch = input("Continue? (y/n): ")
+    if ch.lower() != 'y':
+        break
+
+
+#Q19
+def get_item(l,i):
+    try:
+          return l[i]
+    except IndexError:
+          return "Index Error"
+    
+print(get_item([1,2,3],5))
+
+
+#Q20
+def get_value(d, key):
+    try:
+         return d[key]
+    except KeyError:
+         return "Key not found"
+
+data = {"name": "Ram"}
+print(get_value(data, "name"))
+print(get_value(data, "age"))
+
+
+#Q21
+while True:
+    try:
+         num = int(input("Enter an integer: "))
+         print("You entered:", num)
+         break
+    except ValueError:
+         print("Invalid input. Try again.")
+
+
+#Q22
+try:
+     num = int(input("Enter number: "))
+    
+     result = num / int(input("Enter divisor: "))
+     print("Result:", result)
+
+     lst = [1, 2, 3]
+     print(lst[5])
+
+     d = {"a": 1}
+     print(d["b"])
+
+except ValueError:
+     print("ValueError: Invalid number entered.")
+
+except TypeError:
+     print("TypeError occurred.")
+
+except ZeroDivisionError:
+     print("ZeroDivisionError: Cannot divide by zero.")
+
+except IndexError:
+     print("IndexError: Invalid list index.")
+
+except KeyError:
+     print("KeyError: Key not found.")
